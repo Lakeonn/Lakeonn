@@ -1,4 +1,4 @@
-## Hi, I'm Olalekan 👋
+## Hello, I'm Olalekan 👋
 
 Analytics Engineer with experience designing data platforms, dimensional models, semantic layers, and automated ELT pipelines.
 
@@ -20,4 +20,4 @@ Analytics Engineer with experience designing data platforms, dimensional models,
 
 - "Users_pipeline" Analytics Engineering Platform
 
-- Workforce Analytics Platform
+- Workforce Analytics SQL analysis. 
