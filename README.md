@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Olalekan 👋
 
-<!--
-**Lakeonn/Lakeonn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analytics Engineer with experience designing data platforms, dimensional models, semantic layers, and automated ELT pipelines.
 
-Here are some ideas to get you started:
+## Core Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Microsoft Fabric
+
+- SQL
+
+- Python
+
+- dbt
+
+- Snowflake
+
+- Power BI
+
+## Featured Projects
+
+- Analytics Engineering Platform
+
+- API Ingestion Framework
+
+- Workforce Analytics Platform
