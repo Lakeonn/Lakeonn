@@ -18,8 +18,6 @@ Analytics Engineer with experience designing data platforms, dimensional models,
 
 ## Featured Projects
 
-- Analytics Engineering Platform
-
-- API Ingestion Framework
+- "Users_pipeline" Analytics Engineering Platform
 
 - Workforce Analytics Platform
